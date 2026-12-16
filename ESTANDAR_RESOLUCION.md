@@ -120,6 +120,10 @@ En las preguntas `open` **no se borra** el bloque `.crit` (criterio oficial) ni 
 
 1. En la caja de la introducción (`<div class="warn">` dentro de `section.intro`), sustituye la frase sobre las explicaciones «¿Por qué?» por:
    `Cada pregunta incluye, al corregir, una <strong>resolución paso a paso</strong> y una <strong>regla mnemotécnica o pista de estrategia</strong> de redacción propia…`
+   - Si la intro **no tiene** esa frase (pruebas con preguntas abiertas), añade justo después de `<p class="meta">…</p>`:
+     `<div class="warn">Cada pregunta incluye, al corregir, una <strong>resolución paso a paso</strong> y una <strong>regla mnemotécnica o pista de estrategia</strong> de redacción propia, que completa el criterio oficial de corrección.</div>`
+   - Si la intro dice que la página **no indica respuestas correctas** (pruebas sin clave), cámbialo para explicar que la puntuación sigue siendo por autoevaluación y que la respuesta que se muestra es una **propuesta no oficial**.
+   - Si una prueba repite las mismas preguntas en dos cuadernillos (ordinario y adaptado) con los mismos datos, comprueba que los estímulos coinciden y reutiliza la misma resolución en ambas.
 2. En `index.html`, en la tarjeta del archivo:
    - añade `<span class="b sol">Resolución paso a paso</span>` al final de `<span class="meta">`;
    - añade ` resolución paso a paso mnemotecnia` al final del atributo `data-s` (para el buscador).
