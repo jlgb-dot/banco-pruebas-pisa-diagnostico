@@ -10,9 +10,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
-| Diagnóstico | 30 | 10 | 20 |
+| Diagnóstico | 30 | 12 | 18 |
 | PISA | 51 | 0 | 51 |
-| **Total** | **81** | **10** | **71** |
+| **Total** | **81** | **12** | **69** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -25,7 +25,7 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | 5 | ⬜ | [`Lengua_2010-11.html`](Diagnostico/01_Lengua/Lengua_2010-11.html) | 2010-11 · Lengua castellana · 2.º ESO | 18 | Clave oficial |  |  |
 | 6 | ⬜ | [`Lengua_2011-12.html`](Diagnostico/01_Lengua/Lengua_2011-12.html) | 2011-12 · Lengua castellana · 2.º ESO | 17 | Clave oficial |  |  |
 | 7 | ⬜ | [`Lengua_2012-13.html`](Diagnostico/01_Lengua/Lengua_2012-13.html) | 2012-13 · Lengua castellana · 2.º ESO | 17 | Clave oficial |  |  |
-| 8 | ⬜ | [`Lengua_2023-24.html`](Diagnostico/01_Lengua/Lengua_2023-24.html) | 2023-24 · Lengua castellana · 2.º ESO | 48 | Sin clave oficial · autoevaluación |  |  |
+| 8 | ✅ | [`Lengua_2023-24.html`](Diagnostico/01_Lengua/Lengua_2023-24.html) | 2023-24 · Lengua castellana · 2.º ESO | 48 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 48 (dos cuadernillos con las mismas preguntas). Avisos: P22 algo ambigua (Dark también muestra empatía; propuesta B); P23 cita «a todo el mundo», pero la reseña dice «a cualquier alumno de 2.º o 3.º de la ESO». |
 | 9 | ⬜ | [`Lengua_2024-25.html`](Diagnostico/01_Lengua/Lengua_2024-25.html) | 2024-25 · Lengua castellana · 2.º ESO (actividades liberadas) | 80 | Clave oficial |  |  |
 
 ## `Diagnostico/02_Matematicas/`
@@ -58,7 +58,7 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | 23 | ⬜ | [`Frances_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Frances_2010-11.html) | 2010-11 · Francés · 2.º ESO | 14 | Clave oficial |  |  |
 | 24 | ⬜ | [`Ingles_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2010-11.html) | 2010-11 · Inglés · 2.º ESO | 14 | Clave oficial |  |  |
 | 25 | ✅ | [`Aleman_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Aleman_2023-24.html) | 2023-24 · Alemán · 2.º ESO | 18 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 18 (transcripción oficial incluida). Avisos: P5, el origen de Martin no se dice en el audio; P15, falta en el texto alemán la frase «en todas estas producciones actúan niños» (respuesta prevista D); P16 es vocabulario ajeno al texto; erratas «Was is», «night», «eine Schulpreis». |
-| 26 | ⬜ | [`Frances_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Frances_2023-24.html) | 2023-24 · Francés · 2.º ESO | 36 | Sin clave oficial · autoevaluación |  |  |
+| 26 | ✅ | [`Frances_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Frances_2023-24.html) | 2023-24 · Francés · 2.º ESO | 36 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 36 (dos cuadernillos con las mismas preguntas). Avisos: P2 llama «Alexandre» a la presentadora (es Anne); P5, el origen de Megan no se dice en el audio; P16 es vocabulario ajeno al texto; erratas «cette texte», «La comèdie musical à l’Espagne», «étés … crées». |
 | 27 | ✅ | [`Ingles_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2023-24.html) | 2023-24 · Inglés · 2.º ESO | 36 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 36 (dos cuadernillos con las mismas preguntas). Avisos: P1 ambigua (la opción B dice «journalist» y Megan es meteoróloga); P5, el origen de Megan no se dice en el audio; P16 es vocabulario ajeno al texto y falta «be» en la frase 4; erratas «advices», «In all these production». |
 | 28 | ⬜ | [`Ingles_2024-25.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2024-25.html) | 2024-25 · Inglés · 2.º ESO (actividades liberadas) | 80 | Clave oficial |  |  |
 
