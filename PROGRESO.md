@@ -10,9 +10,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
-| Diagnóstico | 30 | 4 | 26 |
+| Diagnóstico | 30 | 7 | 23 |
 | PISA | 51 | 0 | 51 |
-| **Total** | **81** | **4** | **77** |
+| **Total** | **81** | **7** | **74** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -34,9 +34,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 |---:|:---:|---|---|---:|---|---|---|
 | 10 | ⬜ | [`Matematicas_2006-07.html`](Diagnostico/02_Matematicas/Matematicas_2006-07.html) | 2006-07 · Matemáticas · 2.º ESO | 17 | Clave oficial |  |  |
 | 11 | ⬜ | [`Matematicas_2007-08.html`](Diagnostico/02_Matematicas/Matematicas_2007-08.html) | 2007-08 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
-| 12 | ⬜ | [`Matematicas_2008-09.html`](Diagnostico/02_Matematicas/Matematicas_2008-09.html) | 2008-09 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
-| 13 | ⬜ | [`Matematicas_2009-10.html`](Diagnostico/02_Matematicas/Matematicas_2009-10.html) | 2009-10 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
-| 14 | ⬜ | [`Matematicas_2010-11.html`](Diagnostico/02_Matematicas/Matematicas_2010-11.html) | 2010-11 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
+| 12 | ✅ | [`Matematicas_2008-09.html`](Diagnostico/02_Matematicas/Matematicas_2008-09.html) | 2008-09 · Matemáticas · 2.º ESO | 18 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 18. Errata en la pauta de P11 (superficie «300 cm» en lugar de 300 cm²). Aviso en P6: la amiga se llama Luisa al principio y Julia después. |
+| 13 | ✅ | [`Matematicas_2009-10.html`](Diagnostico/02_Matematicas/Matematicas_2009-10.html) | 2009-10 · Matemáticas · 2.º ESO | 18 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 18. Avisos menores: en P10 el rótulo del 5 % es «ESO» en el gráfico y «NO ESTUDIOS» en los ejes; en P16 dos rebajas (15 % y 10 %) quedan fuera del 20-40 % anunciado. |
+| 14 | ✅ | [`Matematicas_2010-11.html`](Diagnostico/02_Matematicas/Matematicas_2010-11.html) | 2010-11 · Matemáticas · 2.º ESO | 18 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 18. Erratas en la pauta: P15 dice «2500 gigas… 200 gigas» (son 2500 MB frente a 2000 MB); P14, en Alejandra pone «algo más» donde debe decir «algo menos». |
 | 15 | ✅ | [`Matematicas_2011-12.html`](Diagnostico/02_Matematicas/Matematicas_2011-12.html) | 2011-12 · Matemáticas · 2.º ESO | 18 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 18. Aviso en P1: la expresión E aparece mal transcrita en la página («x3 + ––» en lugar de x³ + x/3). |
 | 16 | ✅ | [`Matematicas_2012-13.html`](Diagnostico/02_Matematicas/Matematicas_2012-13.html) | 2012-13 · Matemáticas · 2.º ESO | 17 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 17. Ninguna errata. |
 | 17 | ✅ | [`Matematicas_2023-24.html`](Diagnostico/02_Matematicas/Matematicas_2023-24.html) | 2023-24 · Matemáticas · 2.º ESO | 44 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 44 (22 del cuadernillo adaptado repiten las del ordinario). Avisos en P10/P32 (enunciado ambiguo: «cuántos más» = 500, pero D = 1 025 sería el total) y P22/P44 (la factura suma 1 836 €, no 1 800 €). |
