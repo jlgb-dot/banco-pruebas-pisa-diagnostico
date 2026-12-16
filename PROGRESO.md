@@ -10,9 +10,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
-| Diagnóstico | 30 | 1 | 29 |
+| Diagnóstico | 30 | 4 | 26 |
 | PISA | 51 | 0 | 51 |
-| **Total** | **81** | **1** | **80** |
+| **Total** | **81** | **4** | **77** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -37,9 +37,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | 12 | ⬜ | [`Matematicas_2008-09.html`](Diagnostico/02_Matematicas/Matematicas_2008-09.html) | 2008-09 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
 | 13 | ⬜ | [`Matematicas_2009-10.html`](Diagnostico/02_Matematicas/Matematicas_2009-10.html) | 2009-10 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
 | 14 | ⬜ | [`Matematicas_2010-11.html`](Diagnostico/02_Matematicas/Matematicas_2010-11.html) | 2010-11 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
-| 15 | ⬜ | [`Matematicas_2011-12.html`](Diagnostico/02_Matematicas/Matematicas_2011-12.html) | 2011-12 · Matemáticas · 2.º ESO | 18 | Clave oficial |  |  |
-| 16 | ⬜ | [`Matematicas_2012-13.html`](Diagnostico/02_Matematicas/Matematicas_2012-13.html) | 2012-13 · Matemáticas · 2.º ESO | 17 | Clave oficial |  |  |
-| 17 | ⬜ | [`Matematicas_2023-24.html`](Diagnostico/02_Matematicas/Matematicas_2023-24.html) | 2023-24 · Matemáticas · 2.º ESO | 44 | Sin clave oficial · autoevaluación |  |  |
+| 15 | ✅ | [`Matematicas_2011-12.html`](Diagnostico/02_Matematicas/Matematicas_2011-12.html) | 2011-12 · Matemáticas · 2.º ESO | 18 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 18. Aviso en P1: la expresión E aparece mal transcrita en la página («x3 + ––» en lugar de x³ + x/3). |
+| 16 | ✅ | [`Matematicas_2012-13.html`](Diagnostico/02_Matematicas/Matematicas_2012-13.html) | 2012-13 · Matemáticas · 2.º ESO | 17 | Clave oficial | 2026-12-16 | Criterio oficial correcto en las 17. Ninguna errata. |
+| 17 | ✅ | [`Matematicas_2023-24.html`](Diagnostico/02_Matematicas/Matematicas_2023-24.html) | 2023-24 · Matemáticas · 2.º ESO | 44 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 44 (22 del cuadernillo adaptado repiten las del ordinario). Avisos en P10/P32 (enunciado ambiguo: «cuántos más» = 500, pero D = 1 025 sería el total) y P22/P44 (la factura suma 1 836 €, no 1 800 €). |
 | 18 | ✅ | [`Matematicas_2024-25.html`](Diagnostico/02_Matematicas/Matematicas_2024-25.html) | 2024-25 · Matemáticas · 2.º ESO (actividades liberadas) | 48 | Clave oficial | 2026-12-16 | Clave correcta en las 48 preguntas. Avisos añadidos en P5 (el equipo A solo juega 2 partidos, pero la opción correcta supone 3) y P24 (el sistema no tiene solución natural). |
 
 ## `Diagnostico/03_Ciencias/`
