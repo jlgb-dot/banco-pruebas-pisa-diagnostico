@@ -10,9 +10,9 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
-| Diagnóstico | 30 | 7 | 23 |
+| Diagnóstico | 30 | 10 | 20 |
 | PISA | 51 | 0 | 51 |
-| **Total** | **81** | **7** | **74** |
+| **Total** | **81** | **10** | **71** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -54,12 +54,12 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | N.º | Estado | Archivo | Prueba | Preguntas | Clave original | Fecha | Incidencias en la clave/enunciado |
 |---:|:---:|---|---|---:|---|---|---|
-| 22 | ⬜ | [`Aleman_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Aleman_2010-11.html) | 2010-11 · Alemán · 2.º ESO | 14 | Sin clave oficial · autoevaluación |  |  |
+| 22 | ✅ | [`Aleman_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Aleman_2010-11.html) | 2010-11 · Alemán · 2.º ESO | 14 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 14. Falta el audio oficial: en P5-P7 y P12-P14 solo hay pistas y deducciones (P14.1 sí se deduce). Avisos: P3.2 ambigua; P13 dice «seis elementos» pero hay ocho; en el texto de la página falta la frase 2 de P9. |
 | 23 | ⬜ | [`Frances_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Frances_2010-11.html) | 2010-11 · Francés · 2.º ESO | 14 | Clave oficial |  |  |
 | 24 | ⬜ | [`Ingles_2010-11.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2010-11.html) | 2010-11 · Inglés · 2.º ESO | 14 | Clave oficial |  |  |
-| 25 | ⬜ | [`Aleman_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Aleman_2023-24.html) | 2023-24 · Alemán · 2.º ESO | 18 | Sin clave oficial · autoevaluación |  |  |
+| 25 | ✅ | [`Aleman_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Aleman_2023-24.html) | 2023-24 · Alemán · 2.º ESO | 18 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 18 (transcripción oficial incluida). Avisos: P5, el origen de Martin no se dice en el audio; P15, falta en el texto alemán la frase «en todas estas producciones actúan niños» (respuesta prevista D); P16 es vocabulario ajeno al texto; erratas «Was is», «night», «eine Schulpreis». |
 | 26 | ⬜ | [`Frances_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Frances_2023-24.html) | 2023-24 · Francés · 2.º ESO | 36 | Sin clave oficial · autoevaluación |  |  |
-| 27 | ⬜ | [`Ingles_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2023-24.html) | 2023-24 · Inglés · 2.º ESO | 36 | Sin clave oficial · autoevaluación |  |  |
+| 27 | ✅ | [`Ingles_2023-24.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2023-24.html) | 2023-24 · Inglés · 2.º ESO | 36 | Sin clave oficial · autoevaluación | 2026-12-16 | Sin clave oficial: respuestas propuestas en las 36 (dos cuadernillos con las mismas preguntas). Avisos: P1 ambigua (la opción B dice «journalist» y Megan es meteoróloga); P5, el origen de Megan no se dice en el audio; P16 es vocabulario ajeno al texto y falta «be» en la frase 4; erratas «advices», «In all these production». |
 | 28 | ⬜ | [`Ingles_2024-25.html`](Diagnostico/04_Lenguas_extranjeras/Ingles_2024-25.html) | 2024-25 · Inglés · 2.º ESO (actividades liberadas) | 80 | Clave oficial |  |  |
 
 ## `Diagnostico/05_Social/`
