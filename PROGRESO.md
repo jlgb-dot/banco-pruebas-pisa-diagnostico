@@ -11,8 +11,8 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
 | Diagnóstico | 30 | 12 | 18 |
-| PISA | 51 | 8 | 43 |
-| **Total** | **81** | **20** | **61** |
+| PISA | 51 | 9 | 42 |
+| **Total** | **81** | **21** | **60** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -78,7 +78,7 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | N.º | Estado | Archivo | Prueba | Preguntas | Clave original | Fecha | Incidencias en la clave/enunciado |
 |---:|:---:|---|---|---:|---|---|---|
-| 31 | ⬜ | [`PISA_2000-2003_Matematicas_Items_liberados_INECSE.html`](PISA/01_Matematicas/PISA_2000-2003_Matematicas_Items_liberados_INECSE.html) | 2000-2003 · Matemáticas · Ítems liberados (INECSE) | 49 | Clave oficial parcial |  |  |
+| 31 | ✅ | [`PISA_2000-2003_Matematicas_Items_liberados_INECSE.html`](PISA/01_Matematicas/PISA_2000-2003_Matematicas_Items_liberados_INECSE.html) | 2000-2003 · Matemáticas · Ítems liberados (INECSE) | 49 | Clave oficial parcial | 2026-12-17 | 49 preguntas revisadas. Clave oficial correcta en todas; propuestas sin clave en 3.8 (pista B) y 4.9 (figura D). Imágenes de estímulo recolocadas: la de «Manzanas» era el mapa de la Antártida (ahora en su sitio, con el esquema de Manzanos del recurso INEE), el diagrama de CO2 estaba en «Ping-Pong» y se quitó de cada bloque la página que pertenecía al siguiente. Avisos: Pregunta 38 de «El mejor coche» sin tarjeta propia, texto de «Granjas» dentro de 4.9 y opciones cortadas en 19.21. |
 | 32 | ✅ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 1 de 3) | 75 | Clave oficial parcial | 2026-12-17 | Clave oficial verificada en 61 abiertas y 9 de opción múltiple; 5 respuestas propuestas (sin clave): 3 coinciden con la clave oficial de su pregunta gemela del mismo archivo (Fármaco P3 = C, MP3 P2 = C, Salsas = 90) y las 2 de Fármaco P2 (D, 32 mg) se leen del gráfico y cuadran con el 40 % oficial. Errata en la clave de Elena P1 (26.1): data-ans=E, pero la correcta es F («la misma velocidad»; clave oficial B en el original A-D) — aviso en la tarjeta, data-ans sin cambiar. Elena P2: criterio desordenado (mezcla «28» y «B»). Opciones rotuladas E-H/E-I en Pingüinos P1 y Fuji P1 (clave correcta). Frecuencia de goteo 20.2 es MP3 P2. Concentración de un fármaco repite P2 y P3 en dos estímulos. |
 | 33 | ✅ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte2.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte2.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 2 de 3) | 69 | Clave oficial parcial | 2026-12-17 | 69 preguntas revisadas. Clave oficial correcta en todas. Avisos: letras de opciones J-N (13.1), O-R (13.3) y S-V (14.2, sin clave oficial; propuesta U «En S»), criterio vacío en 29.4 y tarjeta «Unidad 63» (30.4). |
 | 34 | ⬜ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte3.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte3.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 3 de 3) | 17 | Clave oficial |  |  |
