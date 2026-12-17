@@ -13,8 +13,8 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
 | Diagnóstico | 30 | 12 | 18 |
-| PISA | 51 | 9 | 42 |
-| **Total** | **81** | **21** | **60** |
+| PISA | 51 | 10 | 41 |
+| **Total** | **81** | **22** | **59** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -119,7 +119,7 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 
 | N.º | Estado | Archivo | Prueba | Preguntas | Clave original | Fecha | Incidencias en la clave/enunciado | Revisión de páginas |
 |---:|:---:|---|---|---:|---|---|---|---|
-| 60 | ⬜ | [`PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte1.html`](PISA/03_Ciencias/PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte1.html) | 2000-2006 · Ciencias · Ítems liberados (INECSE) (parte 1 de 2) | 68 | Clave oficial parcial |  |  | 🔧 2026-12-17: 3 graves, 13 menores |
+| 60 | ✅ | [`PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte1.html`](PISA/03_Ciencias/PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte1.html) | 2000-2006 · Ciencias · Ítems liberados (INECSE) (parte 1 de 2) | 68 | Clave oficial parcial | 2026-12-17 | 68 preguntas revisadas. Clave oficial correcta en todas. Sin clave: Semmelweis y ozono (1.50-1.62, propuestas) y 3 preguntas de actitud (sin respuesta correcta). Avisos: preguntas del ozono bajo «Semmelweis», bloques «Investigación científica», «Unidad 6» y «Trabajo con calor» que pertenecen a otra unidad, y 25.2 con una afirmación perdida. | 🔧 2026-12-17: 3 graves, 13 menores (PR 12); en esta PR se quitan además las páginas de «Viruela del ratón» en «Trabajo con calor» y de «Ultrasonidos» en «La luz de las estrellas» |
 | 61 | ⬜ | [`PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte2.html`](PISA/03_Ciencias/PISA_2000-2006_Ciencias_Items_liberados_INECSE_parte2.html) | 2000-2006 · Ciencias · Ítems liberados (INECSE) (parte 2 de 2) | 29 | Clave oficial |  |  | 🔧 2026-12-17: 0 graves, 6 menores |
 | 62 | ⬜ | [`PISA_2000-2012_Ciencias_Estimulos_y_preguntas_recurso_didactico_INEE_parte1.html`](PISA/03_Ciencias/PISA_2000-2012_Ciencias_Estimulos_y_preguntas_recurso_didactico_INEE_parte1.html) | 2000-2012 · Ciencias · Estímulos y preguntas (recurso didáctico INEE) (parte 1 de 2) | 81 | Clave oficial parcial |  |  | 🔧 2026-12-17: 1 grave, 2 menores |
 | 63 | ⬜ | [`PISA_2000-2012_Ciencias_Estimulos_y_preguntas_recurso_didactico_INEE_parte2.html`](PISA/03_Ciencias/PISA_2000-2012_Ciencias_Estimulos_y_preguntas_recurso_didactico_INEE_parte2.html) | 2000-2012 · Ciencias · Estímulos y preguntas (recurso didáctico INEE) (parte 2 de 2) | 46 | Clave oficial parcial |  |  | 🔧 2026-12-17: 0 graves, 2 menores |
