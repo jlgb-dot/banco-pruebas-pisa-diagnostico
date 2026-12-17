@@ -11,8 +11,8 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | Bloque | Archivos | Completados | Pendientes |
 |---|---:|---:|---:|
 | Diagnóstico | 30 | 12 | 18 |
-| PISA | 51 | 6 | 45 |
-| **Total** | **81** | **18** | **63** |
+| PISA | 51 | 7 | 44 |
+| **Total** | **81** | **19** | **62** |
 
 ## `Diagnostico/01_Lengua/`
 
@@ -79,7 +79,7 @@ Seguimiento de la aplicación de [`ESTANDAR_RESOLUCION.md`](ESTANDAR_RESOLUCION.
 | N.º | Estado | Archivo | Prueba | Preguntas | Clave original | Fecha | Incidencias en la clave/enunciado |
 |---:|:---:|---|---|---:|---|---|---|
 | 31 | ⬜ | [`PISA_2000-2003_Matematicas_Items_liberados_INECSE.html`](PISA/01_Matematicas/PISA_2000-2003_Matematicas_Items_liberados_INECSE.html) | 2000-2003 · Matemáticas · Ítems liberados (INECSE) | 49 | Clave oficial parcial |  |  |
-| 32 | ⬜ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 1 de 3) | 75 | Clave oficial parcial |  |  |
+| 32 | ✅ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte1.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 1 de 3) | 75 | Clave oficial parcial | 2026-12-17 | Clave oficial verificada en 61 abiertas y 9 de opción múltiple; 5 respuestas propuestas (sin clave): 3 coinciden con la clave oficial de su pregunta gemela del mismo archivo (Fármaco P3 = C, MP3 P2 = C, Salsas = 90) y las 2 de Fármaco P2 (D, 32 mg) se leen del gráfico y cuadran con el 40 % oficial. Errata en la clave de Elena P1 (26.1): data-ans=E, pero la correcta es F («la misma velocidad»; clave oficial B en el original A-D) — aviso en la tarjeta, data-ans sin cambiar. Elena P2: criterio desordenado (mezcla «28» y «B»). Opciones rotuladas E-H/E-I en Pingüinos P1 y Fuji P1 (clave correcta). Frecuencia de goteo 20.2 es MP3 P2. Concentración de un fármaco repite P2 y P3 en dos estímulos. |
 | 33 | ⬜ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte2.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte2.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 2 de 3) | 69 | Clave oficial parcial |  |  |
 | 34 | ⬜ | [`PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte3.html`](PISA/01_Matematicas/PISA_2000-2012_Matematicas_84_preguntas_recurso_didactico_INEE_parte3.html) | 2000-2012 · Matemáticas · 84 preguntas (recurso didáctico INEE) (parte 3 de 3) | 17 | Clave oficial |  |  |
 | 35 | ⬜ | [`PISA_2012_Matematicas_Ejemplos_PISA_para_centros_extracto.html`](PISA/01_Matematicas/PISA_2012_Matematicas_Ejemplos_PISA_para_centros_extracto.html) | 2012 · Matemáticas · Ejemplos de PISA para Centros (extracto) | 2 | Clave oficial |  |  |
